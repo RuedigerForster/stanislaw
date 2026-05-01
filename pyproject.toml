@@ -1,0 +1,26 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "stanislaw"
+version = "0.1.0"
+description = "CNN-based chromatogram integration learning Empower style"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy",
+    "scipy",
+    "matplotlib",
+    "pillow",
+    "netCDF4",
+    "jax",
+    "flax",
+    "optax",
+    "torch",
+    "torchvision",
+    "rainbow-api",
+    "PyWavelets",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["stanislaw"]

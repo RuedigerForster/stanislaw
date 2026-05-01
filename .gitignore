@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+.venv/
+
+# ML artifacts
+checkpoints*/
+checkpoint.pkl
+*.log
+
+# Generated plots (keep Wow_signal.jpeg and logo intentionally)
+*.png
+
+# Data and exchange directories
+/data/
+/exchange/
+
+# Training data archives (published separately on Zenodo)
+*.zip
+*.tar.gz
+*.tgz
+
+# Documents
+*.pdf
+
+# IDE / tools
+.mypy_cache/
+.claude/
+.vscode/
+
+# Scratch / notes
+Gemini prompt
+README.html
+*.txt
+
+# Design log — kept local only
+DESIGN_LOG.md
